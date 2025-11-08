@@ -31,5 +31,3 @@ showing how clean software architecture improves flexibility, scalability, and m
 - **Paradigm:** Object-Oriented Programming (OOP)  
 - **Design Principles:** SOLID, GoF Design Patterns  
 
-   ```bash
-   git clone https://github.com/USERNAME/lab-system-design-patterns.git
